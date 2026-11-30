@@ -43,3 +43,9 @@ print(df['region'].value_counts())
 selected_df = df[['region', 'product', 'revenue']]
 
 print(selected_df.shape)
+
+# ---Exercise 8---
+
+df.to_csv('data/explored.csv', index=False)
+
+print("File saved successfully")
