@@ -37,3 +37,9 @@ print(df['per_unit'].mean())
 
 print(df['region'].unique())
 print(df['region'].value_counts())
+
+# ---Exercise 7---
+
+selected_df = df[['region', 'product', 'revenue']]
+
+print(selected_df.shape)
