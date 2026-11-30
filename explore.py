@@ -1,3 +1,21 @@
+"""
+SELF-ASSESSMENT
+
+1. A boolean filter selects only rows that meet a certain condition. For example,
+   df[df['region'] == 'South'] returns only rows where the region is South.
+
+2. df["revenue"] returns a Series (one column).
+   df[["revenue"]] returns a DataFrame (still one column, but in DataFrame form).
+   The difference matters when a method requires a DataFrame instead of a Series.
+
+3. Pandas is useful because it can quickly analyze and manipulate thousands of rows
+   of data with just a few lines of code, which is much faster than doing the same
+   work manually in Excel.
+"""
+
+
+# ---Exercise 1---
+
 import pandas as pd
 
 df = pd.read_csv('data/retail_sales.csv')
