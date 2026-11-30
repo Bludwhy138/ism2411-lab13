@@ -13,3 +13,7 @@ south = df[df['region'] == 'South']
 
 print(len(south))
 print(south.head())
+
+# ---Exercise 3---
+
+print(df.sort_values('revenue', ascending=False).head(5))
